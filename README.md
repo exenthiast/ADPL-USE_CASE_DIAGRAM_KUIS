@@ -51,3 +51,8 @@ flowchart TB
 oke-width:1px;
   classDef uc fill:#efefef,stroke:#333,stroke-width:1px;
   class UC1,UC2,UC3,UC4,UC5,UC6,UC7,UC8,UC9,UC10,UC11,UC12,UC13,UC14 uc;
+  
+  <img width="3840" height="1083" alt="ADPL-UseCase-Kuis-543220" src="https://github.com/user-attachments/assets/93a3be88-aee9-4d58-92d8-5de6df589e22" />
+
+
+
